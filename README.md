@@ -1,8 +1,5 @@
 # MalcaZdej
 
-## 1. Ime in namen aplikacije
-**MalcaZdej** je preprosta spletna aplikacija v Djangou, namenjena pregledu dnevne ponudbe šolskih malic ter enostavnemu naročanju in upravljanju ponudbe za dijake in osebje.
-
 ## 2. Navodila za namestitev in zagon
 1. Klonirajte repozitorij:
    ```bash
