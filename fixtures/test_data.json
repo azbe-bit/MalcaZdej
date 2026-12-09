@@ -3,7 +3,7 @@
   "model": "malice.sola",
   "pk": 1,
   "fields": {
-    "naziv": "SŠTS Šiška",
+    "naziv": "SÅ TS Å iÅ¡ka",
     "kraj": "Ljubljana"
   }
 },
@@ -11,8 +11,8 @@
   "model": "malice.malica",
   "pk": 1,
   "fields": {
-    "naziv": "Domaèi dunajec z rahlim pirejem",
-    "opis": "Okus otroštva na enem kroniku! Soèen in hrustljav zrezek, pripravljen po tradicionalnem receptu, v kombinaciji z roèno pripravljenim, bogatim krompirjevim pirejem. Preprosto, pošteno in izjemno okusno.",
+    "naziv": "DomaÄi dunajec z rahlim pirejem",
+    "opis": "Okus otroÅ¡tva na enem kroÅ¾niku! SoÄen in hrustljav zrezek, pripravljen po tradicionalnem receptu, v kombinaciji z roÄno pripravljenim, bogatim krompirjevim pirejem. Preprosto, poÅ¡teno in izjemno okusno.",
     "cena": "7.49",
     "slika": "malice/dunajc_pire.jpg",
     "datum_objave": "2026-12-09T11:21:21.771Z",
@@ -24,7 +24,7 @@
   "model": "malice.malica",
   "pk": 2,
   "fields": {
-    "naziv": "Èufti",
+    "naziv": "ÄŒufti",
     "opis": "SEM PRILEPI CEL OPIS IZ ADMINA",
     "cena": "6.67",
     "slika": "malice/cufti.jpg",
@@ -37,8 +37,8 @@
   "model": "malice.malica",
   "pk": 3,
   "fields": {
-    "naziv": "Goveji gola s polento",
-    "opis": "Poèasi kuhana govedina v gosti, bogati omaki s èebulo, èesnom, kumino in sladko papriko. Zraven se poda topla, kremasta koruzna polenta ali kos sveega kruha.",
+    "naziv": "Goveji golaÅ¾ s polento",
+    "opis": "PoÄasi kuhana govedina v gosti, bogati omaki s Äebulo, Äesnom, kumino in sladko papriko. Zraven se poda topla, kremasta koruzna polenta ali kos sveÅ¾ega kruha.",
     "cena": "6.49",
     "slika": "malice/images.jpg",
     "datum_objave": "2026-12-09T12:00:10.344Z",
@@ -50,10 +50,10 @@
   "model": "malice.malica",
   "pk": 4,
   "fields": {
-    "naziv": "Sendviè s pršutom, sirom in rukolo",
-    "opis": "Hrustljava ciabatta ali svea emlja, namazana z maslom ali sirnim namazom, obloena s tankimi rezinami kraškega pršuta, poltrdim sirom (npr. edamec ali gauda) in sveo rukolo.",
+    "naziv": "SendviÄ s prÅ¡utom, sirom in rukolo",
+    "opis": "Hrustljava ciabatta ali sveÅ¾a Å¾emlja, namazana z maslom ali sirnim namazom, obloÅ¾ena s tankimi rezinami kraÅ¡kega prÅ¡uta, poltrdim sirom (npr. edamec ali gauda) in sveÅ¾o rukolo.",
     "cena": "4.00",
-    "slika": "malice/sendviè_s_pršutom.jpg",
+    "slika": "malice/sendviÄ_s_prÅ¡utom.jpg",
     "datum_objave": "2026-12-09T12:06:43.819Z",
     "kategorija": "hladna",
     "sola": null
@@ -63,8 +63,8 @@
   "model": "malice.malica",
   "pk": 5,
   "fields": {
-    "naziv": "Bogata solata z opeèenim pišèancem (Cezarjeva solata)",
-    "opis": "Hrustljava zelena solata (rimska ali ledenka), narezana hladna peèena pišèanèja prsa, krutoni (opeèene kocke kruha) in nariban parmezan, prelit s kremastim prelivom iz jogurta ali majoneze, èesna in inèunov.",
+    "naziv": "Bogata solata z opeÄenim piÅ¡Äancem (Cezarjeva solata)",
+    "opis": "Hrustljava zelena solata (rimska ali ledenka), narezana hladna peÄena piÅ¡ÄanÄja prsa, krutoni (opeÄene kocke kruha) in nariban parmezan, prelit s kremastim prelivom iz jogurta ali majoneze, Äesna in inÄunov.",
     "cena": "5.00",
     "slika": "malice/cezarjeva_solata.jpg",
     "datum_objave": "2026-12-09T12:09:12.327Z",
@@ -77,7 +77,7 @@
   "pk": 6,
   "fields": {
     "naziv": "Tortilja s tuno in koruzo",
-    "opis": "Mehka pšenièna tortilja, namazana s kremnim sirom ali kislo smetano, napolnjena s tuno iz konzerve, sladko koruzo, narezanim paradinikom, kumaro in listi solate, tesno zvita in prerezana na pol.",
+    "opis": "Mehka pÅ¡eniÄna tortilja, namazana s kremnim sirom ali kislo smetano, napolnjena s tuno iz konzerve, sladko koruzo, narezanim paradiÅ¾nikom, kumaro in listi solate, tesno zvita in prerezana na pol.",
     "cena": "5.50",
     "slika": "malice/tuna_tortilja.png",
     "datum_objave": "2026-12-09T12:11:14.341Z",
